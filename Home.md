@@ -29,7 +29,9 @@ The following add-ons are not required but the skin does have support built-in. 
 
 > I only see unwatched status indicators. Is there an option to display watched status indicators as well?
 
-No, there isn't and there never will be. There is an indicator if the item is unwatched or when it's partly watched. If there is no indicator, the item is not watched. I find this obvious and logical, and thus feel there is no added value in placing an indicator on files that have been watched. If you are reading a book, you place a bookmark where you stopped reading. You don't put a bookmark on every page you've read so far.
+No, there isn't and there never will be. There is an indicator if the item is unwatched or when it's partly watched. If there is no indicator, the item is not watched. I find this obvious and logical, and thus feel there is no added value in placing an indicator on files that have been watched. 
+
+If you are reading a book, you place a bookmark where you stopped reading. You don't put a bookmark on every page you've read so far.
 
 > Can the skin be made more transparent to see more of the fanart?
 
@@ -37,7 +39,9 @@ Yes it can, but no it won't be. Make it an option!? Still no.
 
 > Will you add discarts ?
 
-No, I find them incredibly tacky. Make it an option!? Still no.
+No, I find them incredibly tacky. Presenting non-physical media as physical media is just silly. 
+
+Make it an option!? Still no.
 
 > Can you add feature X or Y?
 
