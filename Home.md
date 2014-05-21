@@ -11,19 +11,19 @@
 ### Required add-ons
 To get the most out of reFocus the following add-ons are required. These add-ons should be installed automatically when you install the skin. If they are not, please install manually using the links below. Certain skin features will not be available if one or more of these add-ons are not installed on your system.
 
-* Watchlist
-* Library Data Provider
-* Fanart Grabber
-* Artwork Downloader
-* TV Show Next Aired
-* Artist Slideshow
+* [Watchlist](https://github.com/unfledged/script.watchlist/) (installed automatically only when you have my repository add-on installed)
+* [Library Data Provider](https://github.com/BigNoid/service.library.data.provider/)
+* [Fanart Grabber](http://forum.xbmc.org/showthread.php?tid=166572)
+* [Artwork Downloader](https://github.com/XBMC-Addons/script.artwork.downloader%20)
+* [TV Show Next Aired](https://github.com/WayneD/script.tv.show.next.aired)
+* [Artist Slideshow](https://github.com/pkscout/script.artistslideshow)
 
 ### Supported Add-ons
 The following add-ons are not required but the skin does have support built-in. You will need to install these manually through XBMC's Add-on Browser.
 
-* Tv Tunes
-* Cinema Experience
-* CU LRC Lyrics
+* [Tv Tunes](http://wiki.xbmc.org/index.php?title=Add-on:TvTunes)
+* [Cinema Experience](http://wiki.xbmc.org/index.php?title=Add-on:Cinema_Experience)
+* [CU LRC Lyrics](http://wiki.xbmc.org/index.php?title=Add-on:CU_LRC_Lyrics)
 
 ##FAQ
 
