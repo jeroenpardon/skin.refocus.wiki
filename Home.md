@@ -2,8 +2,12 @@
 ### Stable version
 [Go here](https://github.com/jeroenpardon/xbmc.repo.jeroen)
 
+requirement: [XBMC 13 Gotham](http://xbmc.org/download/)
+
 ### Development version
 [Download zip](https://github.com/jeroenpardon/skin.refocus/archive/master.zip)
+
+requirement: [XBMC 14 Helix development build](http://wiki.xbmc.org/index.php?title=Development_builds)
 
 After you have downloaded the [zip file](https://github.com/jeroenpardon/skin.refocus/archive/master.zip), please refer to [this guide](http://wiki.xbmc.org/index.php?title=HOW-TO:Install_an_Add-on_from_a_zip_file) to learn how to install the skin in XBMC.
 
