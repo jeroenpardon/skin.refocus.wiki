@@ -49,7 +49,7 @@ Yes it can, but no it won't be. Make it an option!? Still no.
 
 > Will you add discarts ?
 
-No, I find them incredibly tacky. Presenting non-physical media as physical media is just silly. 
+No, I find them incredibly tacky. Presenting digital media as physical media is just silly. 
 
 Make it an option!? Still no.
 
