@@ -1,9 +1,7 @@
 ## Installing reFocus
 ### Stable version
-[Go here](https://github.com/jeroenpardon/xbmc.repo.jeroen)
-
-requirement: [XBMC 13 Gotham](http://xbmc.org/download/)
-
+reFocus is available for download on XBMC's official repository. [Read this] guide(http://wiki.xbmc.org/index.php?title=HOW-TO:Change_skins) for instructions.
+ 
 ### Development version
 [Download zip](https://github.com/jeroenpardon/skin.refocus/archive/master.zip)
 
@@ -12,6 +10,10 @@ requirement: [XBMC 14 Helix development build](http://wiki.xbmc.org/index.php?ti
 After you have downloaded the [zip file](https://github.com/jeroenpardon/skin.refocus/archive/master.zip), please refer to [this guide](http://wiki.xbmc.org/index.php?title=HOW-TO:Install_an_Add-on_from_a_zip_file) to learn how to install the skin in XBMC.
 
 Or use a Git client to checkout and make sure the skin.refocus folder resides in the add-ons folder of your [XBMC profile](http://wiki.xbmc.org/index.php?title=Profile_Directory).
+
+Periodically compiled release candidates of new versions will be made available on reFocus' own repository in preparation of launching on XBMC's official repository. 
+
+[Go here](https://github.com/jeroenpardon/xbmc.repo.jeroen) to install this repository in XBMC.
 
 ## Add-ons
 ### Required add-ons
