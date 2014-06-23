@@ -1,6 +1,6 @@
 ## Installing reFocus
 ### Stable version
-reFocus is available for download on XBMC's official repository. [Please refer to this guide](http://wiki.xbmc.org/index.php?title=HOW-TO:Change_skins) for instructions.
+reFocus is available for download on XBMC's official repository. Please refer to [this page](http://wiki.xbmc.org/index.php?title=HOW-TO:Change_skins) for instructions.
  
 ### Development version
 [Download zip](https://github.com/jeroenpardon/skin.refocus/archive/master.zip)
