@@ -17,8 +17,8 @@ Periodically compiled release candidates of new versions will be made available 
 ### Required add-ons
 To get the most out of reFocus the following add-ons are required. These add-ons should be installed automatically when you install the skin. If they are not, please install manually using the links below. Certain skin features will not be available if one or more of these add-ons are not installed on your system.
 
-* [Skin Shortcuts](https://github.com/unfledged/script.skinshortcuts) (starting reFocus 1.3.0 and up)
-* [Watchlist](https://github.com/unfledged/script.watchlist/) (installed automatically only when you have [my repository add-on](https://github.com/jeroenpardon/xbmc.repo.jeroen/releases) installed)
+* [Skin Shortcuts](https://github.com/unfledged/script.skinshortcuts)
+* [Watchlist](https://github.com/unfledged/script.watchlist/)
 * [Library Data Provider](https://github.com/BigNoid/service.library.data.provider/)
 * [Fanart Grabber](http://forum.xbmc.org/showthread.php?tid=166572)
 * [Artwork Downloader](https://github.com/XBMC-Addons/script.artwork.downloader%20)
