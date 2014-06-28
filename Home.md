@@ -32,7 +32,7 @@ The following add-ons are not required but the skin does have support built-in. 
 * [Cinema Experience](http://wiki.xbmc.org/index.php?title=Add-on:Cinema_Experience)
 * [CU LRC Lyrics](http://wiki.xbmc.org/index.php?title=Add-on:CU_LRC_Lyrics)
 
-### Translations
+## Translations
 If you want to contribute by translating reFocus into your language(s), you are more than welcome to join a language team or create a new one. More information can be found [here](http://forum.xbmc.org/showthread.php?tid=187505)
 
 A big thanks to all the people providing translations for reFocus!
