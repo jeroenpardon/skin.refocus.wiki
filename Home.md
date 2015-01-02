@@ -39,6 +39,11 @@ A big thanks to all the people providing translations for reFocus!
 
 ##FAQ
 
+> When installing, I get an error message saying "dependencies not met"
+The cause for this is always one or more add-ons expected by reFocus not being installed or your system. Or you are using an other (outdated) version of one or more of these add-ons. Make sure your add-ons are all updated. If the problem persists double check by opening the addon.xml file in the skin.refocus folder. in between the <requires> tags all required add-ons are listed. Check whether **all** of the correct versions of these add-ons are installed. If you are completely sure you have the correct ones, post a full debug log on the forum. Do not open an issue in Github for this please.
+
+No, there isn't and there never will be. There is an indicator if the item is unwatched or when it's partly watched. If there is no indicator, the item is not watched. I find this obvious and logical, and thus feel there is no added value in placing an indicator on files that have been watched. 
+
 > I only see unwatched status indicators. Is there an option to display watched status indicators as well?
 
 No, there isn't and there never will be. There is an indicator if the item is unwatched or when it's partly watched. If there is no indicator, the item is not watched. I find this obvious and logical, and thus feel there is no added value in placing an indicator on files that have been watched. 
