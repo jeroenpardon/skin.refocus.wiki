@@ -5,7 +5,7 @@ reFocus is available for download on Kodi's official repository. Please refer to
 #### Development version(s)
 
 **Preview Releases**
-are compiled preview releases or release candidates of new versions. They are made available on reFocus' own repository in preparation of launching a final version on Kodi's official repository. 
+are compiled preview releases or release candidates of new reFocus versions. They are made available on reFocus' own repository in preparation of launching a final version on Kodi's official repository. 
 
 [Go here](https://github.com/jeroenpardon/xbmc.repo.jeroen) to install this repository in Kodi.
 
