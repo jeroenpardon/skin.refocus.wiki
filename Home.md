@@ -2,7 +2,7 @@
 ### Stable version
 reFocus is available for download on Kodi's official repository. Please refer to [this page](http://wiki.kodi.tv/index.php?title=HOW-TO:Change_skins) for instructions.
  
-### Development version(s)
+#### Development version(s)
 
 #### Preview Releases
 Periodically, compiled preview releases of new versions will be made available on reFocus' own repository in preparation of launching on Kodi's official repository. 
