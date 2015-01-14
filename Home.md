@@ -44,7 +44,7 @@ A big thanks to all the people providing translations for reFocus!
 
 > When installing, I get an error message saying "dependencies not met"
 
-The cause for this is always one or more add-ons expected by reFocus not being installed or your system, or you're using an other (outdated) version of one or more of these add-ons. Make sure your add-ons are all updated. If the problem persists double check by opening the addon.xml file in the skin.refocus folder. In between the <requires> tags all the required add-ons are listed. Check whether **all** of the correct versions of these add-ons are installed. If you are completely sure you have the correct ones, post a [debug log](http://kodi.wiki/view/Log_file/Easy) on the [forum](http://forum.kodi.tv/forumdisplay.php?fid=72). Do not open an issue on Github for this please.
+The cause for this is always one or more of the [required add-ons](https://github.com/jeroenpardon/skin.refocus/wiki#required-add-ons) not being installed or your system, or you're using an other (outdated) version of one or more of these add-ons. Make sure your add-ons are all updated. If the problem persists double check by opening the addon.xml file in the skin.refocus folder. In between the <requires> tags all the required add-ons are listed. Check whether **all** of the correct versions of these add-ons are installed. If you are completely sure you have the correct ones, post a [debug log](http://kodi.wiki/view/Log_file/Easy) on the [forum](http://forum.kodi.tv/forumdisplay.php?fid=72). Do not open an issue on Github for this please.
 
 > I only see unwatched status indicators. Is there an option to display watched status indicators as well?
 
