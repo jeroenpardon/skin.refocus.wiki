@@ -71,6 +71,14 @@ Maybe. But don't get mad when I don't. As much as I hope people will enjoy using
 
 'just make it an option' is just short for 'i can't make design decisions' and it pollutes the UI and focus of the skin. reFocus is not and will never be a swiss army knife type of skin. Apart from that, I just have no motivation to add features I wouldn't ever use myself.
 
+## Donations
+
+Even though I enjoy working on reFocus greatly, thousands of hours have gone into it's continued development over the years.
+
+If you enjoy using my skin for Kodi and would like to buy me a beer to show your appreciation, it is appreciated greatly.
+
+[ ![Image](https://pledgie.com/campaigns/28353.png "Donate Link") ](https://pledgie.com/campaigns/28353 "reFocus")
+
 ## Links
 [reFocus forum at Kodi](http://kodi.tv/forum/forumdisplay.php?f=72)
 
