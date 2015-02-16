@@ -77,7 +77,9 @@ Even though I enjoy working on reFocus greatly, thousands of hours have gone int
 
 If you enjoy using my skin for Kodi and would like to buy me a beer to show your appreciation, it is appreciated greatly.
 
-[ ![Image](https://pledgie.com/campaigns/28353.png "Donate Link") ](https://pledgie.com/campaigns/28353 "reFocus")
+[ ![Image](https://pledgie.com/campaigns/28353.png "Donate Link") ](https://pledgie.com/campaigns/28353 "Pledgie donation button")
+
+[ ![Image](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif "Paypal donation button") ](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=KFFZBPCWR3DCY&lc=US&item_name=reFocus%20for%20Kodi&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted "reFocus")
 
 ## Links
 [reFocus forum at Kodi](http://kodi.tv/forum/forumdisplay.php?f=72)
