@@ -53,6 +53,10 @@ No, there isn't and there never will be. There is an indicator if the item is un
 
 If you are reading a book, you place a bookmark where you stopped reading. You don't put a bookmark on every page you've read so far.
 
+> Can you make the home menu more like the old reFocus?
+
+No, the menu system is totally different. Not only the underlying code, but also in the way it works. I could give you a long list of reasons why the new menu has higher usability, fits in better with the rest of the skin and is overall a much better design. But if you cannot get used to the new menu I suggest you simply move on.
+
 > Can the skin be made more transparent to see more of the fanart?
 
 Yes it can, but no it won't be. Make it an option!? Still no.
