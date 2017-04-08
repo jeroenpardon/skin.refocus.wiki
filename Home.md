@@ -40,7 +40,7 @@ If you want to contribute by translating reFocus into your language(s), you are 
 
 A big thanks to all the people providing translations for reFocus!
 
-##FAQ
+## FAQ
 
 > When installing, I get an error message saying "dependencies not met"
 
